@@ -1,0 +1,42 @@
+body{
+    background-color:#DC143C;
+}
+#box{
+    text-align: center;
+    background-color:#F7CAC9;
+    height: 400px;
+    width: 300px;
+    margin: 150px auto;
+    border: solid 5px #F75270;
+    border-radius: 25px;
+    padding: 10px 20px 10px;
+}
+
+h2{
+    margin:60px auto 30px;
+}
+
+#temp{
+    text-align: center;
+    font-size: large;
+    border: solid 3.5px #F75270;
+    margin-top: 25px;
+    height: 40px;
+    width: 250px;
+    border-radius: 25px;
+    padding: 2px 20px 2px;
+}
+#submit{
+    border: solid 3.5px #FDEBD0;
+    height: 30px;
+    width: 100px;
+    padding: 2px 7px 2px;
+}
+::placeholder{
+    text-align: center;
+}
+#result{
+    margin-top: 50px;
+    font-size: large;
+}
+
